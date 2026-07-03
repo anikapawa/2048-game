@@ -1,4 +1,4 @@
-# 2048 Game (Java Implementation)
+# 2048 Game
 
 A Java-based implementation of the classic 2048 puzzle game featuring a grid-based sliding tile system, undo functionality, persistent game state, and unit-tested game logic. The project demonstrates object-oriented design, separation of concerns, and data structure usage for game state management.
 
